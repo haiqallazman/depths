@@ -4,7 +4,7 @@ A pixel art roguelike that runs in your browser. Explore a dungeon that is diffe
 
 ![Depths poster](assets/poster.png)
 
-**Play it:** https://YOUR-USERNAME.github.io/depths/
+**Play it:** https://haiqallazman.github.io/depths/
 
 ## Features
 
